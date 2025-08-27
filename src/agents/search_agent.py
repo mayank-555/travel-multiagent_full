@@ -37,3 +37,4 @@ def search(intent_info: dict):
         results["hotels"] = db.find_hotels(city, checkin_str, checkout_str)
 
     return results
+
